@@ -1,0 +1,6 @@
+@ThreadTestDemo_HostAddress = http://localhost:5191
+
+GET {{ThreadTestDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
